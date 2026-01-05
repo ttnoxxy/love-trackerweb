@@ -1,0 +1,6 @@
+/* 
+  This file exists because `index.html` links to `/index.css`.
+  Without it, Vite warns during build and the app requests a missing file at runtime.
+*/
+
+

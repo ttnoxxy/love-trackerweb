@@ -1,0 +1,7 @@
+{
+  "name": "Love - Relationship Tracker",
+  "description": "A minimalist, intimate app for couples to track their days together, celebrate milestones, and capture memories.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
